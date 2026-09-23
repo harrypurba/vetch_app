@@ -1,3 +1,8 @@
+## 1.7.8 (2026-09-23)
+
+replace environment forking with base/variant environments
+properly decode hex/base64 keys and ciphertexts in AES and HMAC bindings
+
 ## 1.7.6 (2026-05-22)
 
 - Implemented core Workspace UI with split-pane layout and bottom panel.
